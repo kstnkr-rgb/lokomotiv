@@ -31,6 +31,9 @@ main h1{font-size:clamp(30px,4.5vw,44px);margin:0 0 18px;padding-bottom:12px;bor
 .tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 20px}
 .tabs button{font:600 16px Inter,sans-serif;min-height:44px;padding:0 20px;border:2px solid light-dark(#0b5d3b,#2f8f63);background:transparent;color:inherit;border-radius:3px;cursor:pointer}
 .tabs button[aria-selected=true]{background:#0b5d3b;color:#fff}
+.qz{display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border-radius:3px;background:#d7141a;color:#fff;font:600 16px Inter,sans-serif;text-decoration:none;margin-left:auto}
+.qz:hover{background:#b51016}
+@media(max-width:600px){.qz{margin-left:0}}
 .ctl{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:flex-end;margin:0 0 14px}
 .f{display:flex;flex-direction:column;gap:4px;font-size:13px;color:light-dark(#4b5e54,#9db3a7)}
 .f .rg{display:flex;gap:6px;align-items:center}
@@ -107,6 +110,7 @@ tr.off td{opacity:.4}
 <button role="tab" id="t1" aria-selected="true">Все игроки</button>
 <button role="tab" id="t2" aria-selected="false">По сезонам</button>
 <button role="tab" id="t3" aria-selected="false">Состав на поле</button>
+<a class="qz" href="quiz.html">Викторина: угадай игрока</a>
 </div>
 
 <section id="v1">
