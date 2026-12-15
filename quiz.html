@@ -148,7 +148,7 @@ function newRound(){
   let p; do { p = POOL[Math.floor(Math.random() * POOL.length)]; } while (used.has(p.n));
   used.add(p.n); cur = p; open = 1; tries = []; done = false;
   $('play').hidden = false; $('res').hidden = true; $('q').value = ''; $('msg').textContent = ''; $('msg').className = 'msg'; $('tried').textContent = '';
-  drawFacts(1); $('q').focus();
+  drawFacts(1);
 }
 function finish(ok){
   const pts = ok ? N + 1 - factsUsed : 0;
@@ -195,7 +195,7 @@ function summary(){
   $('play').hidden = true; $('res').hidden = false;
   $('facts').innerHTML = '<li class="sum"><div class="lb">Итоги блока</div><div class="tot">' + bscore + ' ' + pl(bscore, 'очко', 'очка', 'очков') + ' из ' + BLOCK * N + '</div><ol class="sl">' + bres.map(([n, p]) => '<li><span>' + esc(n) + '</span><b>' + (p ? '+' + p : '0') + '</b></li>').join('') + '</ol></li>';
   $('res').innerHTML = '<button class="go" type="button" id="again">Новый блок из ' + BLOCK + ' игроков</button>' + saveForm();
-  $('again').addEventListener('click', newBlock); $('sform').addEventListener('submit', submitScore); $('sname').focus();
+  $('again').addEventListener('click', newBlock); $('sform').addEventListener('submit', submitScore);
   $('score').innerHTML = 'Блок завершен<span class="sp"></span>Очки: <b>' + bscore + '</b>';
 }
 function isRight(txt){
